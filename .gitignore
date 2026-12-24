@@ -5,3 +5,6 @@ __pycache__/
 .pytest_cache/
 .vscode/
 
+# Duplicate copy of the project; keep the repository root as the source.
+/Research Paper Summarization/
+
